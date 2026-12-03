@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="goaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="45%" stop-color="#EA580C"/>
+      <stop offset="82%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="goaSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D4E89"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#goaSky)"/>
+  <circle cx="370" cy="235" r="64" fill="#FEF08A" opacity="0.95"/>
+  <rect x="0" y="295" width="800" height="95" fill="url(#goaSea)"/>
+  <!-- Sun reflection -->
+  <ellipse cx="370" cy="335" rx="68" ry="12" fill="#FDBA74" opacity="0.65"/>
+  <ellipse cx="370" cy="362" rx="95" ry="10" fill="#FDE68A" opacity="0.45"/>
+  <!-- Golden beach -->
+  <path d="M0 385 Q260 360 540 398 T800 375 L800 500 L0 500 Z" fill="#F59E0B"/>
+  <!-- Portuguese Heritage Church Facade on right -->
+  <g transform="translate(555,155)">
+    <rect x="20" y="60" width="145" height="175" fill="#F8FAFC"/>
+    <polygon points="15,60 92,8 170,60" fill="#E2E8F0"/>
+    <rect x="78" y="0" width="28" height="35" fill="#F8FAFC"/>
+    <line x1="92" y1="-16" x2="92" y2="6" stroke="#0B2545" stroke-width="4"/>
+    <line x1="83" y1="-8" x2="101" y2="-8" stroke="#0B2545" stroke-width="4"/>
+    <path d="M74 235 L74 175 A18 18 0 0 1 110 175 L110 235 Z" fill="#0B2545"/>
+    <circle cx="92" cy="105" r="14" fill="#F97316"/>
+  </g>
+  <!-- Palm trees left -->
+  <path d="M88 465 Q120 315 168 165" fill="none" stroke="#0B2545" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#0B2545">
+    <path d="M168 165 Q95 130 48 185 Q115 170 168 165 Z"/>
+    <path d="M168 165 Q148 95 215 92 Q185 138 168 165 Z"/>
+    <path d="M168 165 Q245 130 278 182 Q218 168 168 165 Z"/>
+    <path d="M168 165 Q115 205 90 258 Q135 215 168 165 Z"/>
+  </g>
+</svg>

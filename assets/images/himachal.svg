@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="himSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#1D4E89"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#himSky)"/>
+  <circle cx="635" cy="110" r="40" fill="#FEF08A"/>
+  <!-- Snow-capped Himalayan Peaks -->
+  <polygon points="0,335 170,130 340,335" fill="#1E3A8A"/>
+  <polygon points="170,130 110,205 148,196 175,222 204,195 236,208" fill="#F8FAFC"/>
+  <polygon points="210,340 420,90 630,340" fill="#13315C"/>
+  <polygon points="420,90 340,185 385,176 422,208 462,174 502,190" fill="#FFFFFF"/>
+  <polygon points="480,340 660,145 800,315 800,340" fill="#1E3A8A"/>
+  <polygon points="660,145 602,208 638,202 664,225 696,198 725,212" fill="#F8FAFC"/>
+  <!-- Lush Cedar Pine Valley -->
+  <path d="M0 325 Q240 275 510 335 T800 300 L800 500 L0 500 Z" fill="#14532D"/>
+  <!-- Pine tree silhouettes -->
+  <g fill="#064E3B">
+    <polygon points="75,450 105,345 135,450"/>
+    <polygon points="140,465 175,335 210,465"/>
+    <polygon points="595,460 630,330 665,460"/>
+    <polygon points="670,455 705,345 740,455"/>
+    <polygon points="725,470 760,360 795,470"/>
+  </g>
+  <!-- Winding Mountain Highway -->
+  <path d="M350 500 Q370 430 435 395 Q495 365 440 330" fill="none" stroke="#334155" stroke-width="56" stroke-linecap="round"/>
+  <path d="M350 500 Q370 430 435 395 Q495 365 440 330" fill="none" stroke="#F97316" stroke-width="4" stroke-dasharray="16 14"/>
+</svg>

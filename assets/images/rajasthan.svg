@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="rajSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="85%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="rajWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13315C"/>
+      <stop offset="100%" stop-color="#1D4E89"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#rajSky)"/>
+  <circle cx="630" cy="145" r="55" fill="#FEF08A" opacity="0.9"/>
+  <!-- Aravalli hills -->
+  <path d="M0 325 Q180 250 380 305 T800 280 L800 350 L0 350 Z" fill="#1E293B" opacity="0.6"/>
+  <!-- Royal Sandstone Palace Silhouette -->
+  <g transform="translate(150,150)" fill="#FDBA74">
+    <rect x="30" y="95" width="440" height="105" fill="#FB923C"/>
+    <rect x="65" y="65" width="370" height="35" fill="#FDBA74"/>
+    <!-- Central Chhatri Dome -->
+    <path d="M210 65 Q250 10 290 65 Z" fill="#FED7AA"/>
+    <rect x="247" y="18" width="6" height="18" fill="#FFF7ED"/>
+    <!-- Side Domes -->
+    <path d="M90 65 Q120 25 150 65 Z" fill="#FED7AA"/>
+    <path d="M350 65 Q380 25 410 65 Z" fill="#FED7AA"/>
+    <!-- Jharokha Arches -->
+    <g fill="#7C2D12">
+      <path d="M95 155 L95 122 A14 14 0 0 1 123 122 L123 155 Z"/>
+      <path d="M160 155 L160 122 A14 14 0 0 1 188 122 L188 155 Z"/>
+      <path d="M236 165 L236 118 A18 18 0 0 1 272 118 L272 165 Z"/>
+      <path d="M312 155 L312 122 A14 14 0 0 1 340 122 L340 155 Z"/>
+      <path d="M377 155 L377 122 A14 14 0 0 1 405 122 L405 155 Z"/>
+    </g>
+  </g>
+  <!-- Udaipur Lake Pichola Reflection -->
+  <rect x="0" y="345" width="800" height="155" fill="url(#rajWater)"/>
+  <g opacity="0.32" fill="#FDBA74">
+    <rect x="190" y="365" width="420" height="8" rx="4"/>
+    <rect x="220" y="390" width="360" height="7" rx="4"/>
+    <rect x="255" y="415" width="290" height="6" rx="3"/>
+    <rect x="290" y="440" width="220" height="5" rx="3"/>
+  </g>
+  <!-- Desert dune foreground -->
+  <path d="M0 465 Q240 430 500 472 T800 450 L800 500 L0 500 Z" fill="#D97706"/>
+</svg>

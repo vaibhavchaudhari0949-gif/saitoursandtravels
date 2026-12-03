@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="kasSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="48%" stop-color="#1D4E89"/>
+      <stop offset="85%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="dalLake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13315C"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kasSky)"/>
+  <circle cx="400" cy="155" r="46" fill="#FEF08A" opacity="0.9"/>
+  <!-- Gulmarg & Pahalgam Snow Mountains -->
+  <polygon points="0,285 150,145 310,285" fill="#1E3A8A"/>
+  <polygon points="150,145 102,192 145,186 168,205 198,190" fill="#FFFFFF"/>
+  <polygon points="220,285 410,120 600,285" fill="#13315C"/>
+  <polygon points="410,120 355,172 396,166 418,185 456,165" fill="#F8FAFC"/>
+  <polygon points="500,285 675,140 800,260 800,285" fill="#1E3A8A"/>
+  <polygon points="675,140 622,186 664,182 686,200 722,182" fill="#FFFFFF"/>
+  <!-- Chinar tree shoreline -->
+  <path d="M0 280 Q250 265 510 285 T800 275 L800 300 L0 300 Z" fill="#064E3B"/>
+  <!-- Dal Lake -->
+  <rect x="0" y="295" width="800" height="205" fill="url(#dalLake)"/>
+  <!-- Mirror reflection of sun -->
+  <ellipse cx="400" cy="345" rx="45" ry="9" fill="#FDBA74" opacity="0.55"/>
+  <!-- Wooden Shikara Boat -->
+  <g transform="translate(245,335)">
+    <path d="M0 48 Q140 72 315 38 L280 65 Q140 84 30 65 Z" fill="#7C2D12"/>
+    <path d="M75 48 L92 8 L225 8 L240 48 Z" fill="#F97316"/>
+    <path d="M88 48 L102 16 L215 16 L228 48 Z" fill="#FFF7ED"/>
+    <rect x="108" y="24" width="100" height="20" rx="4" fill="#F97316" opacity="0.85"/>
+    <!-- Oar -->
+    <line x1="255" y1="36" x2="292" y2="78" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M180 428 Q390 416 610 432" fill="none" stroke="#BAE6FD" stroke-width="3" opacity="0.5"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="kerSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <linearGradient id="kerWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kerSky)"/>
+  <circle cx="215" cy="125" r="44" fill="#FEF08A" opacity="0.9"/>
+  <!-- Munnar Tea Hills -->
+  <path d="M0 285 Q175 180 390 250 T800 205 L800 320 L0 320 Z" fill="#15803D"/>
+  <path d="M0 305 Q220 225 460 285 T800 255 L800 325 L0 325 Z" fill="#166534"/>
+  <!-- Alleppey Backwaters -->
+  <rect x="0" y="315" width="800" height="185" fill="url(#kerWater)"/>
+  <!-- Traditional Wooden Kettuvallam Houseboat -->
+  <g transform="translate(260,260)">
+    <!-- Hull -->
+    <path d="M15 95 Q160 120 315 95 L290 118 Q160 132 40 118 Z" fill="#78350F"/>
+    <!-- Woven bamboo canopy -->
+    <path d="M55 95 Q85 28 165 28 Q245 28 275 95 Z" fill="#D97706"/>
+    <path d="M72 95 Q98 38 165 38 Q232 38 258 95 Z" fill="#F59E0B"/>
+    <rect x="115" y="60" width="38" height="24" rx="4" fill="#0B2545"/>
+    <rect x="172" y="60" width="38" height="24" rx="4" fill="#0B2545"/>
+    <!-- Lantern glow -->
+    <circle cx="48" cy="82" r="6" fill="#FEF08A"/>
+  </g>
+  <!-- Water ripples -->
+  <path d="M190 392 Q360 384 540 395" fill="none" stroke="#99F6E4" stroke-width="3" opacity="0.6"/>
+  <path d="M235 422 Q410 412 595 425" fill="none" stroke="#99F6E4" stroke-width="2.5" opacity="0.45"/>
+  <!-- Coconut Palm Fronds -->
+  <path d="M65 495 Q95 335 132 185" fill="none" stroke="#064E3B" stroke-width="13" stroke-linecap="round"/>
+  <g fill="#065F46">
+    <path d="M132 185 Q65 155 25 205 Q85 190 132 185 Z"/>
+    <path d="M132 185 Q120 115 182 112 Q155 155 132 185 Z"/>
+    <path d="M132 185 Q205 150 235 198 Q180 185 132 185 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="48%" stop-color="#1D4E89"/>
+      <stop offset="82%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="590" cy="145" r="56" fill="#FDE68A" opacity="0.9"/>
+  <circle cx="590" cy="145" r="88" fill="#F97316" opacity="0.22"/>
+  <path d="M0 290 Q140 190 290 255 T580 215 T800 250 L800 500 L0 500 Z" fill="#13315C" opacity="0.72"/>
+  <path d="M0 330 Q180 235 370 300 T710 265 L800 285 L800 500 L0 500 Z" fill="#14532D" opacity="0.88"/>
+  <rect x="0" y="295" width="800" height="75" fill="url(#mist)"/>
+  <!-- Terraced strawberry hills -->
+  <path d="M0 370 Q240 315 510 385 T800 355 L800 500 L0 500 Z" fill="#166534"/>
+  <path d="M0 412 Q260 355 540 420 T800 395 L800 500 L0 500 Z" fill="#15803D"/>
+  <path d="M25 445 Q280 398 560 458 T800 432" fill="none" stroke="#4ADE80" stroke-width="5" stroke-dasharray="12 10" opacity="0.7"/>
+  <path d="M10 475 Q270 430 570 482 T800 462" fill="none" stroke="#86EFAC" stroke-width="4" stroke-dasharray="10 12" opacity="0.65"/>
+  <!-- Strawberry accents in foreground -->
+  <g fill="#EF4444">
+    <circle cx="130" cy="442" r="5"/><circle cx="195" cy="430" r="5"/><circle cx="265" cy="426" r="5"/>
+    <circle cx="345" cy="434" r="5"/><circle cx="420" cy="445" r="5"/><circle cx="660" cy="448" r="5"/>
+  </g>
+  <!-- Valley viewpoint railing silhouette -->
+  <path d="M0 485 L800 485 L800 500 L0 500 Z" fill="#0B2545"/>
+</svg>
